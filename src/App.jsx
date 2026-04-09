@@ -1,6 +1,6 @@
 import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './index.css'
+
+
 import "./App.css";
 import Fire from "./assets/fire emo.png";
 import Star from "./assets/star emo.png";
